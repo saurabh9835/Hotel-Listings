@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLust</title>
+</head>
+<body>
+    <h2>Create a new Listing</h2>
+    <form method="POST" action="/listings">
+        <input name="listing[title]" placeholder="Enter Title"> <br>                                <!--name = "key[value]"-->
+        <textarea name="listing[description]" placeholder="Enter description"></textarea> <br>
+        <input name="listing[image]" placeholder="Image URL" type="text"> <br>
+        <input name="listing[price]" placeholder="Enter price" type="number"> <br>
+        <input name="listing[country]" placeholder="Country name"> <br>
+        <input name="listing[location]" placeholder="Location"> <br>
+        <button>ADD</button>
+        
+    </form>
+</body>
+</html>
